@@ -1,0 +1,1 @@
+﻿some setup notes
